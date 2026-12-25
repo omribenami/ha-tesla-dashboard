@@ -1,0 +1,30 @@
+# A panel view for a wall tablet. Replace every entity with your own.
+title: Tablet
+path: tablet
+type: panel
+theme: Tesla
+cards:
+  - type: custom:tesla-wall-panel
+    title: Home
+    home: /my-dashboard/tablet      # where the panel returns to
+    weather: weather.home
+    calendar: calendar.family
+    lights: [light.living_room, light.kitchen, light.hallway]
+    climate: [climate.downstairs, climate.upstairs]
+    media_player: [media_player.speaker]   # the first one playing is shown
+    volume_entity: media_player.tablet     # optional: the tablet's own volume
+    alarm: alarm_control_panel.home
+    lock: lock.front_door
+    garage: cover.garage
+    camera: camera.driveway
+    cameras:
+      - { entity: camera.driveway, name: Driveway }
+      - { entity: camera.front_door, name: Front door }
+    scenes:
+      - { entity: input_boolean.movie, name: Movie, icon: mdi:movie-open, color: "#ff7a6b" }
+      - { entity: input_boolean.goodnight, name: Goodnight, icon: mdi:weather-night, color: "#6ea8ff" }
+    nav:
+      - { name: Options, path: /config, icon: mdi:cog-outline }
+    tesla: { prefix: my_tesla, name: Model Y }
+    names: { climate.downstairs: Downstairs }
+    icons: { light.living_room: mdi:sofa }

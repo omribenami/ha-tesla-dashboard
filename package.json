@@ -1,0 +1,16 @@
+{
+  "name": "ha-tesla-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/tesla-3d-card.js src/tesla-ui.js src/tesla-wall-panel.js src/jarvis-wall-panel.js --bundle --minify --format=esm --target=es2020 --outdir=dist"
+  },
+  "dependencies": { "three": "0.170.0" },
+  "devDependencies": { "esbuild": "^0.28.0" },
+  "optionalDependencies": {
+    "@gltf-transform/core": "^4.0.0",
+    "@gltf-transform/extensions": "^4.0.0",
+    "@gltf-transform/functions": "^4.0.0",
+    "meshoptimizer": "^1.3.0"
+  }
+}

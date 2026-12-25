@@ -1,0 +1,101 @@
+# Tesla — matches custom:tesla-3d-card. Always dark: near-black canvas, soft graphite cards,
+# one blue accent, green = energy / on, amber = attention. Cards live in www/tesla/tesla-ui.js.
+Tesla:
+  # type
+  ha-font-family-body: Inter, Heebo, "SF Hebrew", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif
+  ha-font-family-heading: Inter, Heebo, "SF Hebrew", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif
+  primary-font-family: Inter, Heebo, "Segoe UI", system-ui, Roboto, sans-serif
+  # colour
+  primary-color: "#3e6ae1"
+  rgb-primary-color: 62, 106, 225
+  light-primary-color: "#26324f"
+  dark-primary-color: "#2f55c0"
+  accent-color: "#6ea8ff"
+  rgb-accent-color: 110, 168, 255
+  primary-text-color: "#f4f5f6"
+  rgb-primary-text-color: 244, 245, 246
+  secondary-text-color: "#9a9da3"
+  rgb-secondary-text-color: 154, 157, 163
+  text-primary-color: "#ffffff"
+  disabled-text-color: "#5f6268"
+  divider-color: "rgba(255,255,255,0.07)"
+  outline-color: "rgba(255,255,255,0.12)"
+  success-color: "#2fd566"
+  warning-color: "#ffb020"
+  error-color: "#ff453a"
+  info-color: "#6ea8ff"
+  # surfaces
+  primary-background-color: "#000000"
+  secondary-background-color: "#1a1b1e"
+  lovelace-background: "#000000"
+  background-image: none
+  card-background-color: "#111214"
+  rgb-card-background-color: 17, 18, 20
+  ha-card-background: "#111214"
+  ha-card-border-radius: 24px
+  ha-card-border-width: 0px
+  ha-card-border-color: transparent
+  ha-card-box-shadow: none
+  ha-card-header-font-size: 18px
+  masonry-view-card-margin: 6px
+  ha-badge-border-radius: 999px
+  # header, sidebar, dialogs
+  app-header-background-color: "#000000"
+  app-header-text-color: "#f4f5f6"
+  app-header-edit-background-color: "#1a1b1e"
+  app-header-selection-bar-color: "#f4f5f6"
+  app-header-border-bottom: 0px solid transparent
+  app-theme-color: "#000000"
+  sidebar-background-color: "#0a0b0c"
+  sidebar-icon-color: "#8d9096"
+  sidebar-text-color: "#c9cbd0"
+  sidebar-selected-icon-color: "#ffffff"
+  sidebar-selected-text-color: "#ffffff"
+  ha-dialog-surface-background: "#16181b"
+  ha-dialog-border-radius: 28px
+  mdc-theme-surface: "#16181b"
+  mdc-theme-on-surface: "#f4f5f6"
+  dialog-backdrop-filter: blur(12px)
+  mdc-shape-small: 12px
+  mdc-shape-medium: 18px
+  mdc-shape-large: 24px
+  # controls
+  switch-checked-button-color: "#ffffff"
+  switch-checked-track-color: "#3e6ae1"
+  switch-unchecked-button-color: "#ffffff"
+  switch-unchecked-track-color: "#3a3d42"
+  slider-color: "#2fd566"
+  slider-knob-color: "#ffffff"
+  slider-track-color: "#33363b"
+  paper-item-icon-color: "#c9cbd0"
+  state-icon-color: "#c9cbd0"
+  input-fill-color: "#1e2023"
+  input-ink-color: "#f4f5f6"
+  input-label-ink-color: "#9a9da3"
+  input-idle-line-color: transparent
+  input-hover-line-color: transparent
+  mdc-text-field-fill-color: "#1e2023"
+  mdc-select-fill-color: "#1e2023"
+  mdc-select-ink-color: "#f4f5f6"
+  mdc-select-label-ink-color: "#9a9da3"
+  mdc-select-idle-line-color: transparent
+  chip-background-color: "#1e2023"
+  ha-color-fill-neutral-quiet-resting: "#1e2023"
+  ha-color-fill-neutral-normal-resting: "#2a2c30"
+  # state colours
+  state-active-color: "#6ea8ff"
+  state-inactive-color: "#8d9096"
+  state-switch-active-color: "#6ea8ff"
+  state-light-active-color: "#ffd479"
+  state-climate-heat-color: "#ff7a45"
+  state-climate-cool-color: "#6ea8ff"
+  state-lock-locked-color: "#2fd566"
+  state-lock-unlocked-color: "#ffb020"
+  state-person-home-color: "#2fd566"
+  state-alarm_control_panel-disarmed-color: "#2fd566"
+  graph-color-1: "#6ea8ff"
+  graph-color-2: "#2fd566"
+  # card-mod: same radius for third-party cards that hard-code their own
+  card-mod-theme: Tesla
+  card-mod-card-yaml: |
+    ha-card { border: 0 !important; box-shadow: none !important; }

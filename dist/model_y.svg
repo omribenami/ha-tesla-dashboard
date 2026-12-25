@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 34 552 186">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cdd2d8"/>
+      <stop offset="0.18" stop-color="#a6aeb7"/>
+      <stop offset="0.36" stop-color="#7d8690"/>
+      <stop offset="0.48" stop-color="#cfd5db"/>
+      <stop offset="0.56" stop-color="#8a939c"/>
+      <stop offset="0.8" stop-color="#5f6770"/>
+      <stop offset="1" stop-color="#3a4047"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="0.6" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="0.85" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="seat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#eef1f4"/>
+      <stop offset="1" stop-color="#c9ced4"/>
+    </linearGradient>
+    <linearGradient id="tint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0f14" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#0b0f14" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b4654"/>
+      <stop offset="0.5" stop-color="#151b23"/>
+      <stop offset="1" stop-color="#0a0d12"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="tire" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.62" stop-color="#2a2f36"/>
+      <stop offset="0.8" stop-color="#14171b"/>
+      <stop offset="1" stop-color="#050607"/>
+    </radialGradient>
+    <radialGradient id="rim" cx="0.45" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#9aa3ad"/>
+      <stop offset="0.7" stop-color="#4b525b"/>
+      <stop offset="1" stop-color="#2b3036"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <g id="wheel">
+      <circle r="44" fill="url(#tire)"/>
+      <circle r="31" fill="url(#rim)"/>
+      <g stroke="#1d2126" stroke-width="7" stroke-linecap="round">
+        <line x1="0" y1="-8" x2="0" y2="-28"/>
+        <line x1="7.6" y1="-2.5" x2="26.6" y2="-8.7"/>
+        <line x1="4.7" y1="6.5" x2="16.5" y2="22.7"/>
+        <line x1="-4.7" y1="6.5" x2="-16.5" y2="22.7"/>
+        <line x1="-7.6" y1="-2.5" x2="-26.6" y2="-8.7"/>
+      </g>
+      <circle r="31" fill="none" stroke="#c9d0d7" stroke-opacity="0.35" stroke-width="1.5"/>
+      <circle r="8" fill="#3a4047"/>
+      <circle r="3" fill="#c9d0d7"/>
+    </g>
+  </defs>
+
+  <ellipse cx="300" cy="200" rx="275" ry="16" fill="url(#shadow)"/>
+
+  <!-- body -->
+  <path d="M 38 150 C 36 128 48 117 82 111 L 192 99 C 226 95 252 70 292 55
+           C 342 40 424 42 474 62 C 508 76 536 99 556 111 C 569 118 573 136 569 151
+           L 560 166 L 503 166 A 50 50 0 0 0 403 166 L 200 166 A 50 50 0 0 0 100 166
+           L 56 166 C 45 163 39 158 38 150 Z" fill="url(#body)"/>
+  <path d="M 38 150 C 36 128 48 117 82 111 L 192 99 C 226 95 252 70 292 55
+           C 342 40 424 42 474 62 C 508 76 536 99 556 111 C 569 118 573 136 569 151
+           L 560 166 L 503 166 A 50 50 0 0 0 403 166 L 200 166 A 50 50 0 0 0 100 166
+           L 56 166 C 45 163 39 158 38 150 Z" fill="url(#sheen)"/>
+
+  <!-- lower body / rocker shade -->
+  <path d="M 200 166 L 403 166 L 398 152 L 205 152 Z" fill="#5f6873" opacity="0.55"/>
+  <path d="M 56 166 L 100 166 C 98 160 96 155 94 150 L 44 152 C 46 160 50 164 56 166 Z" fill="#3c434c" opacity="0.6"/>
+  <path d="M 503 166 L 560 166 L 566 152 L 507 152 C 505 157 504 161 503 166 Z" fill="#3c434c" opacity="0.6"/>
+
+  <!-- greenhouse -->
+  <clipPath id="win"><path d="M 214 101 C 246 93 266 72 298 61 C 344 48 414 49 458 66 C 480 75 495 87 506 99 Z"/></clipPath>
+  <path d="M 214 101 C 246 93 266 72 298 61 C 344 48 414 49 458 66 C 480 75 495 87 506 99 Z" fill="#2a323c"/>
+  <g clip-path="url(#win)">
+    <!-- dashboard -->
+    <path d="M 214 101 C 240 92 262 86 290 86 L 296 101 Z" fill="#11161c"/>
+    <!-- front seat -->
+    <path d="M 318 101 C 314 92 316 80 322 74 C 326 70 334 70 338 74 C 343 80 345 92 343 101 Z" fill="url(#seat)"/>
+    <rect x="321" y="61" width="16" height="11" rx="5" fill="url(#seat)"/>
+    <rect x="326" y="71" width="2.2" height="4" fill="#8d949c"/><rect x="331" y="71" width="2.2" height="4" fill="#8d949c"/>
+    <!-- rear seat -->
+    <path d="M 410 101 C 406 93 407 82 412 76 C 416 72 425 72 429 76 C 434 82 436 93 434 101 Z" fill="url(#seat)"/>
+    <rect x="413" y="64" width="15" height="10" rx="5" fill="url(#seat)"/>
+    <path d="M 436 101 C 438 92 444 84 452 82 L 470 101 Z" fill="#e6e9ed" opacity="0.9"/>
+    <!-- steering wheel -->
+    <ellipse cx="286" cy="86" rx="4" ry="10" fill="none" stroke="#1c232b" stroke-width="3"/>
+  </g>
+  <path d="M 214 101 C 246 93 266 72 298 61 C 344 48 414 49 458 66 C 480 75 495 87 506 99 Z" fill="url(#tint)"/>
+  <path d="M 214 101 C 246 93 266 72 298 61 C 344 48 414 49 458 66" fill="none" stroke="#e9edf1" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="356" y="52" width="7" height="49" fill="#0b0e12"/>
+  <path d="M 300 70 C 330 60 380 58 420 64" fill="none" stroke="url(#shine)" stroke-width="5" opacity="0.5"/>
+
+  <!-- shoulder highlight -->
+  <path d="M 90 114 L 200 104 L 520 104" fill="none" stroke="url(#shine)" stroke-width="3"/>
+
+  <!-- door seams + handles -->
+  <g stroke="#7d8691" stroke-width="1.4" fill="none" opacity="0.8">
+    <path d="M 238 103 C 236 125 236 140 240 152"/>
+    <path d="M 359 103 C 360 125 360 140 358 152"/>
+    <path d="M 470 102 C 478 118 482 132 480 150"/>
+  </g>
+  <rect x="305" y="112" width="26" height="4" rx="2" fill="#8c949e"/>
+  <rect x="418" y="112" width="26" height="4" rx="2" fill="#8c949e"/>
+
+  <!-- side mirror -->
+  <path d="M 222 101 C 226 92 238 90 246 93 L 244 101 Z" fill="#20262e"/>
+
+  <!-- lights -->
+  <path d="M 44 128 C 56 121 72 117 92 115" fill="none" stroke="#e6f6ff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 44 128 C 56 121 72 117 92 115" fill="none" stroke="#7fd3ff" stroke-width="10" stroke-linecap="round" opacity="0.25"/>
+  <path d="M 540 109 C 552 113 562 118 567 124" fill="none" stroke="#ff2b3d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 540 109 C 552 113 562 118 567 124" fill="none" stroke="#ff2b3d" stroke-width="12" stroke-linecap="round" opacity="0.25"/>
+
+  <!-- charge port (left rear) -->
+  <rect x="520" y="124" width="14" height="9" rx="2" fill="#8c949e" opacity="0.7"/>
+
+  <use href="#wheel" x="150" y="166"/>
+  <use href="#wheel" x="453" y="166"/>
+</svg>

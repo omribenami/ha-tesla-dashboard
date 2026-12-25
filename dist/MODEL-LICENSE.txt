@@ -1,0 +1,7 @@
+model_y_2025.glb
+"Tesla Model Y 2025" by joyemeng (https://sketchfab.com/joyemeng)
+https://sketchfab.com/3d-models/tesla-model-y-2025-a66f7673a09d4fcb84d37111433f05a9
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Obtained via the adapted copy at https://vision-less.com/model-y
+Changes: geometry merged per moving part and simplified, licence plates removed, materials reassigned,
+hood hinged, meshopt-compressed. Tesla does not sponsor or endorse this.

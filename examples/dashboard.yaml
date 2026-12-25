@@ -1,0 +1,75 @@
+# One view with the main cards. Replace every entity with your own.
+title: Home
+theme: Tesla
+cards:
+  - type: custom:tesla-home-card
+    weather: weather.home
+    world_clock: { name: London, time_zone: Europe/London }   # optional second clock
+    people:
+      - { entity: person.alex, name: Alex }
+      - { entity: person.sam, name: Sam }
+    facts:
+      - { entity: sensor.sun_next_setting, name: Sunset, relative: true }
+
+  - type: custom:tesla-3d-card
+    prefix: my_tesla
+    name: Model Y
+    color: silver
+
+  - type: custom:tesla-rows-card
+    title: Lights
+    layout: tiles        # leave out for a plain list
+    master: toggle       # adds an all on/off switch
+    count: "on"
+    rows:
+      - { entity: light.living_room, icon: mdi:sofa }
+      - { entity: light.kitchen, icon: mdi:countertop }
+
+  - type: custom:tesla-rows-card
+    title: Irrigation
+    layout: tiles
+    color: "#6ea8ff"
+    on_text: Watering
+    trim: Sprinkler      # drops this word from the end of entity names
+    rows:
+      - switch.front_lawn_sprinkler
+      - switch.back_lawn_sprinkler
+
+  - type: custom:tesla-climate-card
+    entity: climate.downstairs
+    name: Downstairs
+
+  - type: custom:tesla-tv-card
+    title: Living room TV
+    kind: atv            # atv, fire, lg or roku
+    entity: media_player.living_room_tv
+    remote: remote.living_room_tv        # not needed for lg
+    cast: media_player.living_room_cast  # optional: title and artwork
+    apps: [netflix, youtube, prime, spotify]
+
+  - type: custom:tesla-media-card
+    title: Music
+    max_volume: 60
+    players:
+      - { entity: media_player.speaker, name: Speaker }
+
+  - type: custom:tesla-appliance-card
+    kind: vacuum
+    title: Robot vacuum
+    entity: vacuum.robot
+    battery: sensor.robot_battery
+    rows: []
+
+  - type: custom:tesla-alarm-card
+    entity: alarm_control_panel.home
+    modes: [arm_home, arm_away]
+
+  - type: custom:tesla-calendar-card
+    entity: calendar.family
+    first_day: 1         # 0 = Sunday, 1 = Monday
+
+  - type: custom:tesla-stats-card
+    title: Server
+    rings:
+      - { entity: sensor.processor_use, name: CPU, yellow: 75, red: 90 }
+      - { entity: sensor.memory_use_percent, name: Memory }
